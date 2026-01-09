@@ -369,7 +369,7 @@ If you use this work, please cite:
   title={Reward-Hacking Detection via RL-Post-Training of LLMs},
   author={[Author]},
   year={2024},
-  url={https://github.com/[username]/reward_hacking_detector}
+  url={https://github.com/mohammed840/reward_hacking_detector}
 }
 ```
 
